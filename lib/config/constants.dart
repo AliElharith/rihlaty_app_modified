@@ -19,7 +19,7 @@ class AppConstants {
   
   static const String mapsApiKey = String.fromEnvironment(
     'MAPS_API_KEY',
-    defaultValue: '',
+    defaultValue: 'joH9s6UVgKaNlFpKBHhE',
   );
   
   // ============================================
